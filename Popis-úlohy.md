@@ -1,0 +1,1 @@
+Cílem projektu je vytvořit webový blog, který umožní komunitě uživatelů psát recenze a hodnotit filmy.
