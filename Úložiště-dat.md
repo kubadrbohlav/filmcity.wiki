@@ -71,3 +71,4 @@ author = users.id
 | styles | varchar(20) | Ne | default |
 
 **PRIMARY KEY:** id<br>
+**UNIQUE KEY:** email<br>
