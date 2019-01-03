@@ -20,7 +20,10 @@ Tato složka obsahuje soubor **index.php**, který slouží jako controller a zo
 Podsložka **pages** obsahuje soubory s definicemi struktur jednotlivých uživatelských stránek.
 
 ## Obsluha formulářů
+Všechny formuláře jsou validovány pomocí prohlížeče (required, pattern,..), Javascriptu a PHP. Korektní data jsou poté zpracovány funkcemi definovanými v souboru **/core/core.php** a uloženy do databáze.
 
 ## Zabezpečení
+Hesla uživatelů jsou ukládána v zašifrované formě - **Blowfish** (symetrická bloková šifra).
 
-## 
+## Frameworky
+Web používá front-end framework **Bootstrap** (konkrétně komponentu Grid) pro tvorbu responzivního layoutu.
