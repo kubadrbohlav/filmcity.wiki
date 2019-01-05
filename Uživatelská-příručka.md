@@ -37,12 +37,13 @@ Menu obsahující seznam všech kategorií.
 # Detail recenze
 Detail recenze s celým popisem. Na pravé straně se nachází formulář pro hodnocení daného příspěvku (hodnotit lze pouze jednou).
 
+*Obrázek č. 3 - Detail recenze*
 ![Detail recenze](http://zwa.jakub-drbohlav.cz/docs/post.png)
 
 # Uživatelské stránky
 Po přihlášení se dostanete na hlavní stránku uživatelské administrace. (Viz následující obrázek)
 
-*Obrázek č. 3 - Profilová stránka*
+*Obrázek č. 4 - Profilová stránka*
 ![Profilová stránka](http://zwa.jakub-drbohlav.cz/docs/profile-page.png)
 
 ## Uživatelské menu
@@ -61,7 +62,7 @@ Jednoduchý formulář pro úpravu osobních údajů.
 ### Moje filmy
 Správa vlastních recenzí. Zde najdete přehled svých recenzí, které můžete přidávat, upravovat a mazat. (Viz následující obrázek)
 
-*Obrázek č. 3 - Stránka Moje filmy*
+*Obrázek č. 5 - Stránka Moje filmy*
 ![Stránka - Moje filmy](http://zwa.jakub-drbohlav.cz/docs/profile-manage.png)
 
 ### Vzhled
