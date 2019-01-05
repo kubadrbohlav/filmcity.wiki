@@ -40,5 +40,24 @@ Menu obsahující seznam všech kategorií.
 # Uživatelské stránky
 Po přihlášení se dostanete na hlavní stránku uživatelské administrace. (Viz následující obrázek)
 
-*Obrázek č. 2 - Profilová stránka*
+*Obrázek č. 3 - Profilová stránka*
 ![Profilová stránka](http://zwa.jakub-drbohlav.cz/docs/profile-page.png)
+
+## Uživatelské menu
+1. **Můj účet** - profilová stránka
+2. **Osobní údaje** - úprava osobních údajů
+3. **Moje filmy** - správa vlastních recenzí
+4. **Vzhled** - Nastavení skinu stránky
+5. **Odhlášení**
+
+### Můj účet
+Hlavní stránka uživatelské administrace s přehledem osobních údajů.
+
+### Osobní údaje
+Jednoduchý formulář pro úpravu osobních údajů.
+
+### Moje filmy
+...
+
+### Vzhled
+Jednoduchý formulář pro nastavení skinu stránky.
