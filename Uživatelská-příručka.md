@@ -1,4 +1,6 @@
 ## Hlavní stránka a hlavička
+(Viz obrázek č. 1)
+
 ### Hlavička
 V hlavičce se nachází **hlavní menu** stránky. V pravé časti jsou pak **uživatelské odkazy**: pro nepřihlášené uživatele se zobrazuje pouze tlačítko "Přihlásit" a pokud je uživatel již přihlášený, zobrazuje se zde jeho jméno a menu s uživatelskými odkazy (Můj účet, Odhlásit se).
 
@@ -7,3 +9,26 @@ Na hlavní stránce jsou dvě sekce: **TOP 8 nejoblíbenějších filmů** a **s
 
 *Obrázek č. 1 - Hlavní stránka a hlavička*
 ![Hlavní stránka a hlavička](http://zwa.jakub-drbohlav.cz/docs/homepage.png)
+
+## Stránka kategorie
+Stránka kategorie se skládá ze 4 hlavních částí:
+1. Řazení recenzí
+2. Stránkování
+3. Seznam recenzí
+4. Seznam kategorií
+
+(Viz obrázek č. 2)
+
+### Řazení recenzí
+Zde si můžete vybrat v jakém pořadí si chcete recenze zobrazit (Nejnovější, Nejoblíbenější). Stačí vybrat možnost a kliknout na "Seřadit".
+
+### Stránkování
+Tato sekce se zobrazí pokud počet recenzí v kategorii je větší než 10.
+
+### Seznam recenzí
+Seznam recenzí v dané kategorii s možností prokliku na detail recenze.
+
+### Seznam kategorií
+Menu obsahující seznam všech kategorií.
+
+![Stránka kategorie](http://zwa.jakub-drbohlav.cz/docs/category.png)
