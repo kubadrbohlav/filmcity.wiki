@@ -27,3 +27,9 @@ Hesla uživatelů jsou ukládána v zašifrované formě - **Blowfish** (symetri
 
 ## Frameworky
 Web používá front-end framework **Bootstrap** (konkrétně komponentu Grid) pro tvorbu responzivního layoutu.
+
+## Zajímavosti
+* Vysouvací mobilní menu - **jQuery** (/assets/js/scripts.js)
+* ScrollToTop tlačítko - **jQuery** (/assets/js/scripts.js)
+* Speciální hover efekt v hlavním menu - **CSS**
+* Formulář na detailu recenze odesílán pomocí **AJAX** (/assets/js/rate-post.js)
