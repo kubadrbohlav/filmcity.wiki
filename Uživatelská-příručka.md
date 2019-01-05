@@ -31,4 +31,14 @@ Seznam recenzí v dané kategorii s možností prokliku na detail recenze.
 ### Seznam kategorií
 Menu obsahující seznam všech kategorií.
 
+*Obrázek č. 2 - Stránka kategorie*
 ![Stránka kategorie](http://zwa.jakub-drbohlav.cz/docs/category.png)
+
+## Detail recenze
+...
+
+# Uživatelské stránky
+Po přihlášení se dostanete na hlavní stránku uživatelské administrace. (Viz následující obrázek)
+
+*Obrázek č. 2 - Profilová stránka*
+![Profilová stránka](http://zwa.jakub-drbohlav.cz/docs/profile-page.png)
