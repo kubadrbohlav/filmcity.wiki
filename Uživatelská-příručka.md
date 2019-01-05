@@ -35,7 +35,9 @@ Menu obsahující seznam všech kategorií.
 ![Stránka kategorie](http://zwa.jakub-drbohlav.cz/docs/category.png)
 
 # Detail recenze
-...
+Detail recenze s celým popisem. Na pravé straně se nachází formulář pro hodnocení daného příspěvku (hodnotit lze pouze jednou).
+
+![Detail recenze](http://zwa.jakub-drbohlav.cz/docs/post.png)
 
 # Uživatelské stránky
 Po přihlášení se dostanete na hlavní stránku uživatelské administrace. (Viz následující obrázek)
