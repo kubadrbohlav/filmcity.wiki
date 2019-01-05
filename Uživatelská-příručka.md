@@ -57,7 +57,10 @@ Hlavní stránka uživatelské administrace s přehledem osobních údajů.
 Jednoduchý formulář pro úpravu osobních údajů.
 
 ### Moje filmy
-...
+Správa vlastních recenzí. Zde najdete přehled svých recenzí, které můžete přidávat, upravovat a mazat. (Viz následující obrázek)
+
+*Obrázek č. 3 - Stránka Moje filmy*
+![Stránka - Moje filmy](http://zwa.jakub-drbohlav.cz/docs/profile-manage.png)
 
 ### Vzhled
 Jednoduchý formulář pro nastavení skinu stránky.
