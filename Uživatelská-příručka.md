@@ -1,4 +1,4 @@
-## Hlavní stránka a hlavička
+# Hlavní stránka a hlavička
 (Viz obrázek č. 1)
 
 ### Hlavička
@@ -10,7 +10,7 @@ Na hlavní stránce jsou dvě sekce: **TOP 8 nejoblíbenějších filmů** a **s
 *Obrázek č. 1 - Hlavní stránka a hlavička*
 ![Hlavní stránka a hlavička](http://zwa.jakub-drbohlav.cz/docs/homepage.png)
 
-## Stránka kategorie
+# Stránka kategorie
 Stránka kategorie se skládá ze 4 hlavních částí:
 1. Řazení recenzí
 2. Stránkování
@@ -34,7 +34,7 @@ Menu obsahující seznam všech kategorií.
 *Obrázek č. 2 - Stránka kategorie*
 ![Stránka kategorie](http://zwa.jakub-drbohlav.cz/docs/category.png)
 
-## Detail recenze
+# Detail recenze
 ...
 
 # Uživatelské stránky
